@@ -1,18 +1,18 @@
 {
-  "discoveredAt": "2026-09-04T16:04:57.387Z",
+  "discoveredAt": "2026-11-01T14:05:18.594Z",
   "summary": {
     "watchlistItems": 20,
-    "notOnCard": 10,
+    "notOnCard": 8,
     "freshReleases": 8,
-    "novelSearchHits": 3,
-    "candidateCount": 13
+    "novelSearchHits": 2,
+    "candidateCount": 10
   },
   "candidates": [
     {
       "kind": "watchlist-not-on-card",
       "name": "Apache Spark",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 43948,
+      "stars": 44379,
       "docs": [
         "https://spark.apache.org/docs/latest/"
       ],
@@ -24,21 +24,9 @@
     },
     {
       "kind": "watchlist-not-on-card",
-      "name": "Tableau",
-      "reason": "Tracked in watchlist but not present on the public card",
-      "stars": null,
-      "docs": [
-        "https://help.tableau.com/"
-      ],
-      "repos": [],
-      "constraint": "consume",
-      "priority": "low"
-    },
-    {
-      "kind": "watchlist-not-on-card",
       "name": "Dagster",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 16103,
+      "stars": 16360,
       "docs": [
         "https://docs.dagster.io/"
       ],
@@ -52,7 +40,7 @@
       "kind": "watchlist-not-on-card",
       "name": "Apache Airflow",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 46728,
+      "stars": 47337,
       "docs": [
         "https://airflow.apache.org/docs/"
       ],
@@ -64,23 +52,9 @@
     },
     {
       "kind": "watchlist-not-on-card",
-      "name": "Great Expectations",
-      "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 11768,
-      "docs": [
-        "https://docs.greatexpectations.io/"
-      ],
-      "repos": [
-        "great-expectations/great_expectations"
-      ],
-      "constraint": "quality",
-      "priority": "high"
-    },
-    {
-      "kind": "watchlist-not-on-card",
       "name": "Evidence",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 6906,
+      "stars": 7079,
       "docs": [
         "https://docs.evidence.dev/"
       ],
@@ -104,18 +78,6 @@
     },
     {
       "kind": "watchlist-not-on-card",
-      "name": "Snowflake",
-      "reason": "Tracked in watchlist but not present on the public card",
-      "stars": null,
-      "docs": [
-        "https://docs.snowflake.com/"
-      ],
-      "repos": [],
-      "constraint": "warehouse",
-      "priority": "low"
-    },
-    {
-      "kind": "watchlist-not-on-card",
       "name": "BigQuery",
       "reason": "Tracked in watchlist but not present on the public card",
       "stars": null,
@@ -130,7 +92,7 @@
       "kind": "watchlist-not-on-card",
       "name": "Iceberg",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 9203,
+      "stars": 9394,
       "docs": [
         "https://iceberg.apache.org/docs/latest/"
       ],
@@ -141,10 +103,24 @@
       "priority": "high"
     },
     {
+      "kind": "watchlist-not-on-card",
+      "name": "Delta Lake",
+      "reason": "Tracked in watchlist but not present on the public card",
+      "stars": 9065,
+      "docs": [
+        "https://docs.delta.io/latest/index.html"
+      ],
+      "repos": [
+        "delta-io/delta"
+      ],
+      "constraint": null,
+      "priority": "high"
+    },
+    {
       "kind": "github-search-novel",
       "name": "lakekeeper",
       "reason": "Apache Iceberg REST Catalog in Rust — access control, credential vending and audit for every engine and AI agent. Apache 2.0.",
-      "stars": 1438,
+      "stars": 1494,
       "docs": [
         "https://docs.lakekeeper.io"
       ],
@@ -152,20 +128,6 @@
         "lakekeeper/lakekeeper"
       ],
       "htmlUrl": "https://github.com/lakekeeper/lakekeeper",
-      "priority": "medium"
-    },
-    {
-      "kind": "github-search-novel",
-      "name": "omnigraph",
-      "reason": "Lakehouse native graph engine with git-style workflows",
-      "stars": 1096,
-      "docs": [
-        "https://omnigraph.dev"
-      ],
-      "repos": [
-        "ModernRelay/omnigraph"
-      ],
-      "htmlUrl": "https://github.com/ModernRelay/omnigraph",
       "priority": "medium"
     },
     {
@@ -188,39 +150,49 @@
       "name": "dbt",
       "onCard": true,
       "release": {
-        "tag": "v1.12.3",
-        "publishedAt": "2026-08-21T00:28:55Z",
-        "url": "https://github.com/dbt-labs/dbt-core/releases/tag/v1.12.3"
+        "tag": "v1.12.6",
+        "publishedAt": "2026-10-14T10:24:02Z",
+        "url": "https://github.com/dbt-labs/dbt/releases/tag/v1.12.6"
       },
-      "daysSinceRelease": 14
+      "daysSinceRelease": 18
+    },
+    {
+      "name": "DuckDB",
+      "onCard": true,
+      "release": {
+        "tag": "v2.0.0",
+        "publishedAt": "2026-10-21T12:49:12Z",
+        "url": "https://github.com/duckdb/duckdb/releases/tag/v2.0.0"
+      },
+      "daysSinceRelease": 11
     },
     {
       "name": "Databricks",
       "onCard": true,
       "release": {
-        "tag": "v0.135.0",
-        "publishedAt": "2026-09-04T04:34:52Z",
-        "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.135.0"
+        "tag": "v0.158.0",
+        "publishedAt": "2026-10-29T05:25:31Z",
+        "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.158.0"
       },
-      "daysSinceRelease": 0
+      "daysSinceRelease": 3
     },
     {
-      "name": "Semantic layer",
+      "name": "Looker",
       "onCard": true,
       "release": {
-        "tag": "v0.212.0",
-        "publishedAt": "2026-08-19T20:47:35Z",
-        "url": "https://github.com/dbt-labs/metricflow/releases/tag/v0.212.0"
+        "tag": "looker_sdk-v26.22.0",
+        "publishedAt": "2026-10-26T22:42:01Z",
+        "url": "https://github.com/looker-open-source/sdk-codegen/releases/tag/looker_sdk-v26.22.0"
       },
-      "daysSinceRelease": 15
+      "daysSinceRelease": 5
     },
     {
       "name": "OpenLineage",
       "onCard": true,
       "release": {
-        "tag": "1.53.0",
-        "publishedAt": "2026-09-01T16:54:44Z",
-        "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.53.0"
+        "tag": "1.55.0",
+        "publishedAt": "2026-10-30T09:22:04Z",
+        "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.55.0"
       },
       "daysSinceRelease": 2
     },
@@ -228,41 +200,31 @@
       "name": "Dagster",
       "onCard": false,
       "release": {
-        "tag": "1.13.21",
-        "publishedAt": "2026-09-03T20:03:16Z",
-        "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.21"
+        "tag": "1.13.28",
+        "publishedAt": "2026-10-30T15:31:35Z",
+        "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.28"
       },
-      "daysSinceRelease": 0
+      "daysSinceRelease": 1
     },
     {
       "name": "Great Expectations",
-      "onCard": false,
+      "onCard": true,
       "release": {
-        "tag": "1.22.0",
-        "publishedAt": "2026-08-31T13:16:06Z",
-        "url": "https://github.com/fivetran/great_expectations/releases/tag/1.22.0"
+        "tag": "1.24.1",
+        "publishedAt": "2026-10-22T22:09:53Z",
+        "url": "https://github.com/fivetran/great_expectations/releases/tag/1.24.1"
       },
-      "daysSinceRelease": 4
+      "daysSinceRelease": 9
     },
     {
       "name": "OpenLineage",
       "onCard": true,
       "release": {
-        "tag": "1.53.0",
-        "publishedAt": "2026-09-01T16:54:44Z",
-        "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.53.0"
+        "tag": "1.55.0",
+        "publishedAt": "2026-10-30T09:22:04Z",
+        "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.55.0"
       },
       "daysSinceRelease": 2
-    },
-    {
-      "name": "Delta Lake",
-      "onCard": true,
-      "release": {
-        "tag": "v4.4.0",
-        "publishedAt": "2026-08-20T16:52:49Z",
-        "url": "https://github.com/delta-io/delta/releases/tag/v4.4.0"
-      },
-      "daysSinceRelease": 14
     }
   ],
   "watchlistStatus": [
@@ -277,9 +239,9 @@
       "repos": [
         {
           "fullName": "dbt-labs/dbt-core",
-          "stars": 13780,
-          "forks": 2546,
-          "pushedAt": "2026-09-04T15:38:06Z",
+          "stars": 14106,
+          "forks": 2654,
+          "pushedAt": "2026-11-01T09:12:58Z",
           "description": "dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.",
           "homepage": "https://getdbt.com",
           "topics": [
@@ -293,22 +255,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v1.12.3",
-            "publishedAt": "2026-08-21T00:28:55Z",
-            "url": "https://github.com/dbt-labs/dbt-core/releases/tag/v1.12.3"
+            "tag": "v1.12.6",
+            "publishedAt": "2026-10-14T10:24:02Z",
+            "url": "https://github.com/dbt-labs/dbt/releases/tag/v1.12.6"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 14
+          "daysSinceRelease": 18
         }
       ],
       "signal": {
-        "stars": 13780,
+        "stars": 14106,
         "daysSincePush": 0,
-        "daysSinceRelease": 14,
+        "daysSinceRelease": 18,
         "latestRelease": {
-          "tag": "v1.12.3",
-          "publishedAt": "2026-08-21T00:28:55Z",
-          "url": "https://github.com/dbt-labs/dbt-core/releases/tag/v1.12.3"
+          "tag": "v1.12.6",
+          "publishedAt": "2026-10-14T10:24:02Z",
+          "url": "https://github.com/dbt-labs/dbt/releases/tag/v1.12.6"
         }
       }
     },
@@ -323,10 +285,10 @@
       "repos": [
         {
           "fullName": "duckdb/duckdb",
-          "stars": 40993,
-          "forks": 3715,
-          "pushedAt": "2026-09-04T15:57:35Z",
-          "description": "DuckDB is an analytical in-process SQL database management system",
+          "stars": 42727,
+          "forks": 4156,
+          "pushedAt": "2026-10-30T19:19:27Z",
+          "description": "DuckDB is a high-performance analytical database system",
           "homepage": "http://www.duckdb.org",
           "topics": [
             "analytics",
@@ -337,22 +299,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v1.5.5",
-            "publishedAt": "2026-07-22T10:51:50Z",
-            "url": "https://github.com/duckdb/duckdb/releases/tag/v1.5.5"
+            "tag": "v2.0.0",
+            "publishedAt": "2026-10-21T12:49:12Z",
+            "url": "https://github.com/duckdb/duckdb/releases/tag/v2.0.0"
           },
-          "daysSincePush": 0,
-          "daysSinceRelease": 44
+          "daysSincePush": 1,
+          "daysSinceRelease": 11
         }
       ],
       "signal": {
-        "stars": 40993,
-        "daysSincePush": 0,
-        "daysSinceRelease": 44,
+        "stars": 42727,
+        "daysSincePush": 1,
+        "daysSinceRelease": 11,
         "latestRelease": {
-          "tag": "v1.5.5",
-          "publishedAt": "2026-07-22T10:51:50Z",
-          "url": "https://github.com/duckdb/duckdb/releases/tag/v1.5.5"
+          "tag": "v2.0.0",
+          "publishedAt": "2026-10-21T12:49:12Z",
+          "url": "https://github.com/duckdb/duckdb/releases/tag/v2.0.0"
         }
       }
     },
@@ -380,13 +342,13 @@
           ],
           "archived": false,
           "latestRelease": null,
-          "daysSincePush": 64,
+          "daysSincePush": 122,
           "daysSinceRelease": null
         }
       ],
       "signal": {
         "stars": 64,
-        "daysSincePush": 64,
+        "daysSincePush": 122,
         "daysSinceRelease": null,
         "latestRelease": null
       }
@@ -402,9 +364,9 @@
       "repos": [
         {
           "fullName": "databricks/databricks-sdk-py",
-          "stars": 564,
-          "forks": 213,
-          "pushedAt": "2026-09-04T04:25:47Z",
+          "stars": 576,
+          "forks": 228,
+          "pushedAt": "2026-10-29T04:43:35Z",
           "description": "Databricks SDK for Python (Beta)",
           "homepage": "https://databricks-sdk-py.readthedocs.io/",
           "topics": [
@@ -414,22 +376,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v0.135.0",
-            "publishedAt": "2026-09-04T04:34:52Z",
-            "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.135.0"
+            "tag": "v0.158.0",
+            "publishedAt": "2026-10-29T05:25:31Z",
+            "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.158.0"
           },
-          "daysSincePush": 0,
-          "daysSinceRelease": 0
+          "daysSincePush": 3,
+          "daysSinceRelease": 3
         }
       ],
       "signal": {
-        "stars": 564,
-        "daysSincePush": 0,
-        "daysSinceRelease": 0,
+        "stars": 576,
+        "daysSincePush": 3,
+        "daysSinceRelease": 3,
         "latestRelease": {
-          "tag": "v0.135.0",
-          "publishedAt": "2026-09-04T04:34:52Z",
-          "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.135.0"
+          "tag": "v0.158.0",
+          "publishedAt": "2026-10-29T05:25:31Z",
+          "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.158.0"
         }
       }
     },
@@ -444,9 +406,9 @@
       "repos": [
         {
           "fullName": "apache/spark",
-          "stars": 43948,
-          "forks": 29366,
-          "pushedAt": "2026-09-04T15:39:41Z",
+          "stars": 44379,
+          "forks": 29597,
+          "pushedAt": "2026-11-01T00:02:42Z",
           "description": "Apache Spark - A unified analytics engine for large-scale data processing",
           "homepage": "https://spark.apache.org/",
           "topics": [
@@ -466,7 +428,7 @@
         }
       ],
       "signal": {
-        "stars": 43948,
+        "stars": 44379,
         "daysSincePush": 0,
         "daysSinceRelease": null,
         "latestRelease": null
@@ -483,21 +445,21 @@
       "repos": [
         {
           "fullName": "microsoft/powerbi-desktop-samples",
-          "stars": 2104,
-          "forks": 1157,
-          "pushedAt": "2026-08-29T00:28:16Z",
+          "stars": 2224,
+          "forks": 1178,
+          "pushedAt": "2026-10-23T22:17:48Z",
           "description": "Power BI Desktop sample files for the monthly release. Here you can find the PBIX files used in the monthly release videos.",
           "homepage": null,
           "topics": [],
           "archived": false,
           "latestRelease": null,
-          "daysSincePush": 6,
+          "daysSincePush": 8,
           "daysSinceRelease": null
         }
       ],
       "signal": {
-        "stars": 2104,
-        "daysSincePush": 6,
+        "stars": 2224,
+        "daysSincePush": 8,
         "daysSinceRelease": null,
         "latestRelease": null
       }
@@ -514,8 +476,8 @@
         {
           "fullName": "looker-open-source/sdk-codegen",
           "stars": 272,
-          "forks": 202,
-          "pushedAt": "2026-09-02T20:08:39Z",
+          "forks": 206,
+          "pushedAt": "2026-10-29T16:54:46Z",
           "description": "One SDK to rule them all, and in the codegen bind them",
           "homepage": "",
           "topics": [
@@ -535,29 +497,29 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "looker_sdk-v26.12.0",
-            "publishedAt": "2026-07-13T20:35:48Z",
-            "url": "https://github.com/looker-open-source/sdk-codegen/releases/tag/looker_sdk-v26.12.0"
+            "tag": "looker_sdk-v26.22.0",
+            "publishedAt": "2026-10-26T22:42:01Z",
+            "url": "https://github.com/looker-open-source/sdk-codegen/releases/tag/looker_sdk-v26.22.0"
           },
-          "daysSincePush": 1,
-          "daysSinceRelease": 52
+          "daysSincePush": 2,
+          "daysSinceRelease": 5
         }
       ],
       "signal": {
         "stars": 272,
-        "daysSincePush": 1,
-        "daysSinceRelease": 52,
+        "daysSincePush": 2,
+        "daysSinceRelease": 5,
         "latestRelease": {
-          "tag": "looker_sdk-v26.12.0",
-          "publishedAt": "2026-07-13T20:35:48Z",
-          "url": "https://github.com/looker-open-source/sdk-codegen/releases/tag/looker_sdk-v26.12.0"
+          "tag": "looker_sdk-v26.22.0",
+          "publishedAt": "2026-10-26T22:42:01Z",
+          "url": "https://github.com/looker-open-source/sdk-codegen/releases/tag/looker_sdk-v26.22.0"
         }
       }
     },
     {
       "name": "Tableau",
       "onCard": false,
-      "onCardDetected": false,
+      "onCardDetected": true,
       "constraint": "consume",
       "docs": [
         "https://help.tableau.com/"
@@ -576,9 +538,9 @@
       "repos": [
         {
           "fullName": "dbt-labs/metricflow",
-          "stars": 1786,
-          "forks": 202,
-          "pushedAt": "2026-09-03T14:24:37Z",
+          "stars": 1855,
+          "forks": 218,
+          "pushedAt": "2026-10-13T17:38:40Z",
           "description": "MetricFlow allows you to define, build, and maintain metrics in code.",
           "homepage": "https://docs.getdbt.com/docs/build/about-metricflow",
           "topics": [
@@ -592,22 +554,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v0.212.0",
-            "publishedAt": "2026-08-19T20:47:35Z",
-            "url": "https://github.com/dbt-labs/metricflow/releases/tag/v0.212.0"
+            "tag": "v0.213.0",
+            "publishedAt": "2026-09-10T20:48:05Z",
+            "url": "https://github.com/dbt-labs/metricflow/releases/tag/v0.213.0"
           },
-          "daysSincePush": 1,
-          "daysSinceRelease": 15
+          "daysSincePush": 18,
+          "daysSinceRelease": 51
         }
       ],
       "signal": {
-        "stars": 1786,
-        "daysSincePush": 1,
-        "daysSinceRelease": 15,
+        "stars": 1855,
+        "daysSincePush": 18,
+        "daysSinceRelease": 51,
         "latestRelease": {
-          "tag": "v0.212.0",
-          "publishedAt": "2026-08-19T20:47:35Z",
-          "url": "https://github.com/dbt-labs/metricflow/releases/tag/v0.212.0"
+          "tag": "v0.213.0",
+          "publishedAt": "2026-09-10T20:48:05Z",
+          "url": "https://github.com/dbt-labs/metricflow/releases/tag/v0.213.0"
         }
       }
     },
@@ -622,30 +584,30 @@
       "repos": [
         {
           "fullName": "OpenLineage/OpenLineage",
-          "stars": 2644,
-          "forks": 521,
-          "pushedAt": "2026-09-04T11:28:41Z",
+          "stars": 2736,
+          "forks": 559,
+          "pushedAt": "2026-11-01T13:24:14Z",
           "description": "An Open Standard for lineage metadata collection",
           "homepage": "http://openlineage.io",
           "topics": [],
           "archived": false,
           "latestRelease": {
-            "tag": "1.53.0",
-            "publishedAt": "2026-09-01T16:54:44Z",
-            "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.53.0"
+            "tag": "1.55.0",
+            "publishedAt": "2026-10-30T09:22:04Z",
+            "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.55.0"
           },
           "daysSincePush": 0,
           "daysSinceRelease": 2
         }
       ],
       "signal": {
-        "stars": 2644,
+        "stars": 2736,
         "daysSincePush": 0,
         "daysSinceRelease": 2,
         "latestRelease": {
-          "tag": "1.53.0",
-          "publishedAt": "2026-09-01T16:54:44Z",
-          "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.53.0"
+          "tag": "1.55.0",
+          "publishedAt": "2026-10-30T09:22:04Z",
+          "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.55.0"
         }
       }
     },
@@ -660,9 +622,9 @@
       "repos": [
         {
           "fullName": "dagster-io/dagster",
-          "stars": 16103,
-          "forks": 2271,
-          "pushedAt": "2026-09-03T21:29:09Z",
+          "stars": 16360,
+          "forks": 2390,
+          "pushedAt": "2026-10-30T22:21:47Z",
           "description": "An orchestration platform for the development, production, and observation of data assets.",
           "homepage": "https://dagster.io",
           "topics": [
@@ -684,22 +646,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "1.13.21",
-            "publishedAt": "2026-09-03T20:03:16Z",
-            "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.21"
+            "tag": "1.13.28",
+            "publishedAt": "2026-10-30T15:31:35Z",
+            "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.28"
           },
-          "daysSincePush": 0,
-          "daysSinceRelease": 0
+          "daysSincePush": 1,
+          "daysSinceRelease": 1
         }
       ],
       "signal": {
-        "stars": 16103,
-        "daysSincePush": 0,
-        "daysSinceRelease": 0,
+        "stars": 16360,
+        "daysSincePush": 1,
+        "daysSinceRelease": 1,
         "latestRelease": {
-          "tag": "1.13.21",
-          "publishedAt": "2026-09-03T20:03:16Z",
-          "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.21"
+          "tag": "1.13.28",
+          "publishedAt": "2026-10-30T15:31:35Z",
+          "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.28"
         }
       }
     },
@@ -714,9 +676,9 @@
       "repos": [
         {
           "fullName": "apache/airflow",
-          "stars": 46728,
-          "forks": 17757,
-          "pushedAt": "2026-09-04T12:47:41Z",
+          "stars": 47337,
+          "forks": 18271,
+          "pushedAt": "2026-11-01T13:56:29Z",
           "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
           "homepage": "https://airflow.apache.org/",
           "topics": [
@@ -743,29 +705,29 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "3.3.1",
-            "publishedAt": "2026-08-12T09:50:17Z",
-            "url": "https://github.com/apache/airflow/releases/tag/3.3.1"
+            "tag": "3.3.2",
+            "publishedAt": "2026-09-17T11:10:15Z",
+            "url": "https://github.com/apache/airflow/releases/tag/3.3.2"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 23
+          "daysSinceRelease": 45
         }
       ],
       "signal": {
-        "stars": 46728,
+        "stars": 47337,
         "daysSincePush": 0,
-        "daysSinceRelease": 23,
+        "daysSinceRelease": 45,
         "latestRelease": {
-          "tag": "3.3.1",
-          "publishedAt": "2026-08-12T09:50:17Z",
-          "url": "https://github.com/apache/airflow/releases/tag/3.3.1"
+          "tag": "3.3.2",
+          "publishedAt": "2026-09-17T11:10:15Z",
+          "url": "https://github.com/apache/airflow/releases/tag/3.3.2"
         }
       }
     },
     {
       "name": "Great Expectations",
       "onCard": false,
-      "onCardDetected": false,
+      "onCardDetected": true,
       "constraint": "quality",
       "docs": [
         "https://docs.greatexpectations.io/"
@@ -773,9 +735,9 @@
       "repos": [
         {
           "fullName": "great-expectations/great_expectations",
-          "stars": 11768,
-          "forks": 1829,
-          "pushedAt": "2026-09-04T12:09:38Z",
+          "stars": 11912,
+          "forks": 1881,
+          "pushedAt": "2026-11-01T10:04:31Z",
           "description": "Always know what to expect from your data.",
           "homepage": "https://docs.greatexpectations.io/",
           "topics": [
@@ -802,22 +764,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "1.22.0",
-            "publishedAt": "2026-08-31T13:16:06Z",
-            "url": "https://github.com/fivetran/great_expectations/releases/tag/1.22.0"
+            "tag": "1.24.1",
+            "publishedAt": "2026-10-22T22:09:53Z",
+            "url": "https://github.com/fivetran/great_expectations/releases/tag/1.24.1"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 4
+          "daysSinceRelease": 9
         }
       ],
       "signal": {
-        "stars": 11768,
+        "stars": 11912,
         "daysSincePush": 0,
-        "daysSinceRelease": 4,
+        "daysSinceRelease": 9,
         "latestRelease": {
-          "tag": "1.22.0",
-          "publishedAt": "2026-08-31T13:16:06Z",
-          "url": "https://github.com/fivetran/great_expectations/releases/tag/1.22.0"
+          "tag": "1.24.1",
+          "publishedAt": "2026-10-22T22:09:53Z",
+          "url": "https://github.com/fivetran/great_expectations/releases/tag/1.24.1"
         }
       }
     },
@@ -832,9 +794,9 @@
       "repos": [
         {
           "fullName": "evidence-dev/evidence",
-          "stars": 6906,
-          "forks": 411,
-          "pushedAt": "2026-09-02T22:43:19Z",
+          "stars": 7079,
+          "forks": 435,
+          "pushedAt": "2026-10-31T20:02:39Z",
           "description": "Business intelligence as code: build fast, interactive data visualizations in SQL and markdown",
           "homepage": "https://evidence.dev",
           "topics": [
@@ -859,14 +821,14 @@
             "publishedAt": "2026-02-06T16:08:58Z",
             "url": "https://github.com/evidence-dev/evidence/releases/tag/%40evidence-dev/evidence%4040.1.8"
           },
-          "daysSincePush": 1,
-          "daysSinceRelease": 209
+          "daysSincePush": 0,
+          "daysSinceRelease": 267
         }
       ],
       "signal": {
-        "stars": 6906,
-        "daysSincePush": 1,
-        "daysSinceRelease": 209,
+        "stars": 7079,
+        "daysSincePush": 0,
+        "daysSinceRelease": 267,
         "latestRelease": {
           "tag": "@evidence-dev/evidence@40.1.8",
           "publishedAt": "2026-02-06T16:08:58Z",
@@ -888,7 +850,7 @@
     {
       "name": "Snowflake",
       "onCard": false,
-      "onCardDetected": false,
+      "onCardDetected": true,
       "constraint": "warehouse",
       "docs": [
         "https://docs.snowflake.com/"
@@ -918,30 +880,30 @@
       "repos": [
         {
           "fullName": "OpenLineage/OpenLineage",
-          "stars": 2644,
-          "forks": 521,
-          "pushedAt": "2026-09-04T11:28:41Z",
+          "stars": 2736,
+          "forks": 559,
+          "pushedAt": "2026-11-01T13:24:14Z",
           "description": "An Open Standard for lineage metadata collection",
           "homepage": "http://openlineage.io",
           "topics": [],
           "archived": false,
           "latestRelease": {
-            "tag": "1.53.0",
-            "publishedAt": "2026-09-01T16:54:44Z",
-            "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.53.0"
+            "tag": "1.55.0",
+            "publishedAt": "2026-10-30T09:22:04Z",
+            "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.55.0"
           },
           "daysSincePush": 0,
           "daysSinceRelease": 2
         }
       ],
       "signal": {
-        "stars": 2644,
+        "stars": 2736,
         "daysSincePush": 0,
         "daysSinceRelease": 2,
         "latestRelease": {
-          "tag": "1.53.0",
-          "publishedAt": "2026-09-01T16:54:44Z",
-          "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.53.0"
+          "tag": "1.55.0",
+          "publishedAt": "2026-10-30T09:22:04Z",
+          "url": "https://github.com/OpenLineage/OpenLineage/releases/tag/1.55.0"
         }
       }
     },
@@ -956,9 +918,9 @@
       "repos": [
         {
           "fullName": "apache/iceberg",
-          "stars": 9203,
-          "forks": 3508,
-          "pushedAt": "2026-09-04T14:33:15Z",
+          "stars": 9394,
+          "forks": 3644,
+          "pushedAt": "2026-11-01T06:58:43Z",
           "description": "Apache Iceberg",
           "homepage": "https://iceberg.apache.org/",
           "topics": [
@@ -968,29 +930,29 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "apache-iceberg-1.11.0",
-            "publishedAt": "2026-05-20T08:47:57Z",
-            "url": "https://github.com/apache/iceberg/releases/tag/apache-iceberg-1.11.0"
+            "tag": "apache-iceberg-1.12.0",
+            "publishedAt": "2026-09-30T01:52:18Z",
+            "url": "https://github.com/apache/iceberg/releases/tag/apache-iceberg-1.12.0"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 107
+          "daysSinceRelease": 32
         }
       ],
       "signal": {
-        "stars": 9203,
+        "stars": 9394,
         "daysSincePush": 0,
-        "daysSinceRelease": 107,
+        "daysSinceRelease": 32,
         "latestRelease": {
-          "tag": "apache-iceberg-1.11.0",
-          "publishedAt": "2026-05-20T08:47:57Z",
-          "url": "https://github.com/apache/iceberg/releases/tag/apache-iceberg-1.11.0"
+          "tag": "apache-iceberg-1.12.0",
+          "publishedAt": "2026-09-30T01:52:18Z",
+          "url": "https://github.com/apache/iceberg/releases/tag/apache-iceberg-1.12.0"
         }
       }
     },
     {
       "name": "Delta Lake",
       "onCard": false,
-      "onCardDetected": true,
+      "onCardDetected": false,
       "constraint": null,
       "docs": [
         "https://docs.delta.io/latest/index.html"
@@ -998,9 +960,9 @@
       "repos": [
         {
           "fullName": "delta-io/delta",
-          "stars": 8985,
-          "forks": 2170,
-          "pushedAt": "2026-09-04T02:26:03Z",
+          "stars": 9065,
+          "forks": 2205,
+          "pushedAt": "2026-10-31T03:49:52Z",
           "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
           "homepage": "https://delta.io",
           "topics": [
@@ -1012,22 +974,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v4.4.0",
-            "publishedAt": "2026-08-20T16:52:49Z",
-            "url": "https://github.com/delta-io/delta/releases/tag/v4.4.0"
+            "tag": "v4.4.1",
+            "publishedAt": "2026-10-05T23:25:36Z",
+            "url": "https://github.com/delta-io/delta/releases/tag/v4.4.1"
           },
-          "daysSincePush": 0,
-          "daysSinceRelease": 14
+          "daysSincePush": 1,
+          "daysSinceRelease": 26
         }
       ],
       "signal": {
-        "stars": 8985,
-        "daysSincePush": 0,
-        "daysSinceRelease": 14,
+        "stars": 9065,
+        "daysSincePush": 1,
+        "daysSinceRelease": 26,
         "latestRelease": {
-          "tag": "v4.4.0",
-          "publishedAt": "2026-08-20T16:52:49Z",
-          "url": "https://github.com/delta-io/delta/releases/tag/v4.4.0"
+          "tag": "v4.4.1",
+          "publishedAt": "2026-10-05T23:25:36Z",
+          "url": "https://github.com/delta-io/delta/releases/tag/v4.4.1"
         }
       }
     }
@@ -1064,23 +1026,23 @@
       "top": [
         {
           "fullName": "prestodb/presto",
-          "stars": 16729
+          "stars": 16763
         },
         {
           "fullName": "StarRocks/starrocks",
-          "stars": 12075
+          "stars": 12225
         },
         {
           "fullName": "delta-io/delta",
-          "stars": 8985
+          "stars": 9065
         },
         {
           "fullName": "lakekeeper/lakekeeper",
-          "stars": 1438
+          "stars": 1494
         },
         {
           "fullName": "apache/incubator-xtable",
-          "stars": 1216
+          "stars": 1315
         }
       ]
     }
